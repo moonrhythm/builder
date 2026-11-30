@@ -23,7 +23,7 @@ ENV PATH="$PATH:/root/.asdf/bin:/root/.asdf/shims"
 
 RUN asdf plugin add golang && \
 	asdf plugin add nodejs && \
-	asdf plugin add hugo https://github.com/nklmilojevic/asdf-hugo.git && \
+	asdf plugin add hugo && \
 	asdf plugin add bun && \
 	asdf plugin add rust && \
 	asdf plugin add zig && \
