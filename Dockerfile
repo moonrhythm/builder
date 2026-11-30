@@ -1,8 +1,8 @@
-FROM golang:1.27.3-bookworm
+FROM golang:1.27.4-trixie
 
 RUN go install github.com/asdf-vm/asdf/cmd/asdf@v0.20.2
 
-FROM debian:12.15-slim
+FROM debian:13.8-slim
 
 SHELL ["/bin/bash", "-c"]
 
